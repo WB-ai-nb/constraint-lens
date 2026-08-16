@@ -15,10 +15,9 @@
 
 ## Owner-Only Final Steps
 
-- Create or confirm the public repository:
+- Confirm the public repository:
   `https://github.com/WB-ai-nb/constraint-lens`.
-- Push the Git history to the public repository.
-- Run `moon login`.
-- Run `moon publish --dry-run`.
-- Run `moon publish`.
-- Verify the package page and manifest on mooncakes.io.
+- Confirm CI is green in the GitHub `Actions` tab.
+- Verify the package page and manifest on mooncakes.io:
+  `https://mooncakes.io/docs/WB-ai-nb/constraint-lens`
+  and `https://mooncakes.io/api/v0/manifest/WB-ai-nb/constraint-lens`.

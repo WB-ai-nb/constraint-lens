@@ -88,7 +88,11 @@ Constraint Lens 是原创 MoonBit 实现，不是第三方项目移植。仓库�
 
 ## 十、最终提交步骤
 
-申报前需要完成账号侧操作：在 GitHub 上创建公开仓库
-`https://github.com/WB-ai-nb/constraint-lens`，将本地提交推送到该仓库，执行
-`moon login`，再运行 `moon publish --dry-run` 和 `moon publish` 发布到
-mooncakes.io。
+申报时提交以下地址即可：
+
+- GitHub 仓库：`https://github.com/WB-ai-nb/constraint-lens`
+- Mooncakes 文档页：`https://mooncakes.io/docs/WB-ai-nb/constraint-lens`
+- Mooncakes manifest：`https://mooncakes.io/api/v0/manifest/WB-ai-nb/constraint-lens`
+
+本地已完成 `moon login`、`moon publish --dry-run` 和 `moon publish`。正式发布
+命令返回 `Server status: 200 OK`。

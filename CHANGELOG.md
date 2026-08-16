@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 - 2026-08-17
+
+Updated submission identity and release records for the `WB-ai-nb` public
+package, then published the final acceptance build to mooncakes.io.
+
 ## 0.1.0 - 2026-08-10
 
 Added the first public MoonBit implementation of Constraint Lens.

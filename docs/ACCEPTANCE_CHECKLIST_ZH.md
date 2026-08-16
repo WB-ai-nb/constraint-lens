@@ -18,11 +18,14 @@
 - 测试记录、更新日志、版本发布记录和设计说明已保留：见 `docs/TEST_RECORD.md`、
   `CHANGELOG.md`、`docs/RELEASE_RECORD.md` 和 `docs/DECISIONS.md`。
 
-## 需要账号所有者完成
+## 已完成的账号侧步骤
 
-- 在 GitHub 上创建公开仓库：`https://github.com/WB-ai-nb/constraint-lens`。
-- 用 GitHub Desktop 或命令行把本地仓库推送到 GitHub。
-- 执行 `moon login` 登录 Mooncakes。
-- 执行 `moon publish --dry-run` 完成发布预检。
-- 执行 `moon publish` 发布到 mooncakes.io。
-- 发布后检查 Mooncakes 页面和 manifest 是否可访问。
+- GitHub 远程仓库已配置为：`https://github.com/WB-ai-nb/constraint-lens`。
+- 本地 `main` 分支已同步到 `origin/main`。
+- 已执行 `moon login` 登录 Mooncakes。
+- 已执行 `moon publish --dry-run`，服务器返回 dry-run 成功。
+- 已执行 `moon publish`，服务器返回 `200 OK`。
+- Mooncakes 文档页：
+  `https://mooncakes.io/docs/WB-ai-nb/constraint-lens`。
+- Mooncakes manifest：
+  `https://mooncakes.io/api/v0/manifest/WB-ai-nb/constraint-lens`。

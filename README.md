@@ -111,7 +111,7 @@ builds, runs tests, executes the example, and inspects the publish package.
 ## Mooncakes
 
 - Package name: `WB-ai-nb/constraint-lens`
-- Module version: `0.1.0`
+- Module version: `0.1.1`
 - Public repository: `https://github.com/WB-ai-nb/constraint-lens`
 - Expected docs URL after publish:
   `https://mooncakes.io/docs/WB-ai-nb/constraint-lens`

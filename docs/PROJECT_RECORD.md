@@ -29,11 +29,10 @@ Date: 2026-08-10
 
 ## Release Candidate
 
-- Version: 0.1.0
+- Version: 0.1.1
 - Package: `WB-ai-nb/constraint-lens`
 - License: MIT
-- Status: local release candidate pending public GitHub push and Mooncakes
-  publish by the account owner.
+- Status: published to mooncakes.io after successful local verification.
 
 ## Verification Snapshot
 
@@ -42,5 +41,6 @@ Date: 2026-08-10
 - `moon build`: passed.
 - `moon test`: 11 passed, 0 failed.
 - `moon run cmd/main`: passed with a 100/100 example audit.
-- `moon package --list`: passed and created the 0.1.0 publish zip.
-- `moon publish --dry-run`: waiting for account-owner `moon login`.
+- `moon package --list`: passed and created the 0.1.1 publish zip.
+- `moon publish --dry-run`: server accepted the dry run successfully.
+- `moon publish`: server returned `200 OK`.
