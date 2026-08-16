@@ -39,7 +39,7 @@ moon publish --dry-run
 - `moon test`: passed, 11 total tests, 11 passed, 0 failed.
 - `moon run cmd/main`: passed and produced a 100/100 audit report.
 - `moon package --list`: passed and produced
-  `_build/publish/shx-ai-nb-constraint-lens-0.1.0.zip`.
+  `_build/publish/WB-ai-nb-constraint-lens-0.1.0.zip`.
 - `git diff --check`: passed with no whitespace errors.
 - `moon publish --dry-run`: blocked before dry-run validation because the local
   toolchain has no Mooncakes credentials file. The package owner should run

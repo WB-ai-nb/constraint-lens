@@ -25,10 +25,10 @@ materials a reusable rule engine written in MoonBit, with built-in profiles for:
 After publishing, add the package from mooncakes.io:
 
 ```bash
-moon add shx-ai-nb/constraint-lens
+moon add WB-ai-nb/constraint-lens
 ```
 
-If your Mooncakes owner is different, replace `shx-ai-nb` in `moon.mod`,
+If your Mooncakes owner is different, replace `WB-ai-nb` in `moon.mod`,
 `cmd/main/moon.pkg`, and the README URLs before the first release.
 
 ## Usage
@@ -37,7 +37,7 @@ Minimal library usage:
 
 ```mbt
 import {
-  "shx-ai-nb/constraint-lens" @lens
+  "WB-ai-nb/constraint-lens" @lens
 }
 
 test {
@@ -110,13 +110,13 @@ builds, runs tests, executes the example, and inspects the publish package.
 
 ## Mooncakes
 
-- Package name: `shx-ai-nb/constraint-lens`
+- Package name: `WB-ai-nb/constraint-lens`
 - Module version: `0.1.0`
-- Public repository: `https://github.com/shx-ai-nb/constraint-lens`
+- Public repository: `https://github.com/WB-ai-nb/constraint-lens`
 - Expected docs URL after publish:
-  `https://mooncakes.io/docs/shx-ai-nb/constraint-lens`
+  `https://mooncakes.io/docs/WB-ai-nb/constraint-lens`
 - Expected manifest URL after publish:
-  `https://mooncakes.io/api/v0/manifest/shx-ai-nb/constraint-lens`
+  `https://mooncakes.io/api/v0/manifest/WB-ai-nb/constraint-lens`
 
 ## Testing
 

@@ -3,8 +3,8 @@
 ## First-Time Setup
 
 1. Confirm the public GitHub repository is
-   `https://github.com/shx-ai-nb/constraint-lens`.
-2. If the real account owner differs, replace `shx-ai-nb` in `moon.mod`, README
+   `https://github.com/WB-ai-nb/constraint-lens`.
+2. If the real account owner differs, replace `WB-ai-nb` in `moon.mod`, README
    URLs, and `cmd/main/moon.pkg`.
 3. Confirm `version = "0.1.0"` for the first release.
 4. Run `moon login`.

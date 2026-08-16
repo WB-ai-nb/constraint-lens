@@ -1,10 +1,10 @@
-name = "shx-ai-nb/constraint-lens"
+name = "WB-ai-nb/constraint-lens"
 
 version = "0.1.0"
 
 readme = "README.md"
 
-repository = "https://github.com/shx-ai-nb/constraint-lens.git"
+repository = "https://github.com/WB-ai-nb/constraint-lens.git"
 
 license = "MIT"
 

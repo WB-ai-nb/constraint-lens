@@ -30,7 +30,7 @@ Date: 2026-08-10
 ## Release Candidate
 
 - Version: 0.1.0
-- Package: `shx-ai-nb/constraint-lens`
+- Package: `WB-ai-nb/constraint-lens`
 - License: MIT
 - Status: local release candidate pending public GitHub push and Mooncakes
   publish by the account owner.

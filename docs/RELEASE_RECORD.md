@@ -4,9 +4,9 @@
 
 Status: local release candidate.
 
-Package: `shx-ai-nb/constraint-lens`
+Package: `WB-ai-nb/constraint-lens`
 
-Repository: `https://github.com/shx-ai-nb/constraint-lens`
+Repository: `https://github.com/WB-ai-nb/constraint-lens`
 
 Verification:
 
@@ -22,5 +22,5 @@ Result:
 - All local checks passed.
 - Test suite result: 11 passed, 0 failed.
 - Publish archive generated at
-  `_build/publish/shx-ai-nb-constraint-lens-0.1.0.zip`.
+  `_build/publish/WB-ai-nb-constraint-lens-0.1.0.zip`.
 - Mooncakes dry-run is pending `moon login` by the package owner.

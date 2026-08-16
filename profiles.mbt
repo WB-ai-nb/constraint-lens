@@ -197,7 +197,7 @@ pub fn example_text() -> String {
     #|## Installation
     #|
     #|Install through mooncakes.io after the repository owner publishes the
-    #|package. The package name is shx-ai-nb/constraint-lens.
+    #|package. The package name is WB-ai-nb/constraint-lens.
     #|
     #|## Usage
     #|

@@ -3,10 +3,11 @@
 ## Basic Information
 
 - Project name: Constraint Lens
-- Participant: SHX-ai-nb
-- Contact: 2921016822@qq.com
-- GitHub repository: https://github.com/shx-ai-nb/constraint-lens
-- Mooncakes owner: shx-ai-nb
+- Participant: 武步
+- Contact email: wubu1234@qq.com
+- Contact phone: 19733880451
+- GitHub repository: https://github.com/WB-ai-nb/constraint-lens
+- Mooncakes owner: WB-ai-nb
 - Mooncakes package: constraint-lens
 - Project direction: MoonBit native developer tooling library
 - Ported project: No, this is an original MoonBit implementation.
@@ -61,6 +62,6 @@ from unknown or closed sources.
 ## Submission Notes
 
 The local repository is ready for public submission after pushing it to the
-GitHub URL above and publishing `shx-ai-nb/constraint-lens` with `moon publish`.
-If the real account owner differs, replace `shx-ai-nb` consistently before the
+GitHub URL above and publishing `WB-ai-nb/constraint-lens` with `moon publish`.
+If the real account owner differs, replace `WB-ai-nb` consistently before the
 first public release.

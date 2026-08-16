@@ -16,7 +16,7 @@
 ## Owner-Only Final Steps
 
 - Create or confirm the public repository:
-  `https://github.com/shx-ai-nb/constraint-lens`.
+  `https://github.com/WB-ai-nb/constraint-lens`.
 - Push the Git history to the public repository.
 - Run `moon login`.
 - Run `moon publish --dry-run`.
